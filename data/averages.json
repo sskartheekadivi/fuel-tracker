@@ -24,7 +24,7 @@
       "HPCL": {
         "Petrol": 117.14,
         "Diesel": 104.86,
-        "Power95": 127.15,
+        "Power95": 127.16,
         "TurboJet": 108.47
       }
     },
@@ -32,8 +32,8 @@
       "IOCL": {
         "Petrol": 97.7,
         "Diesel": 87.11,
-        "XP95": 103.72,
-        "XtraGreen": 92.17
+        "XP95": 103.71,
+        "XtraGreen": 92.16
       },
       "HPCL": {
         "Petrol": 97.87,
@@ -87,9 +87,9 @@
         "XtraGreen": 105.64
       },
       "HPCL": {
-        "Petrol": 114.31,
+        "Petrol": 114.3,
         "Diesel": 100.27,
-        "Power95": 123.94,
+        "Power95": 123.93,
         "TurboJet": 103.76
       }
     },
@@ -101,10 +101,10 @@
         "XtraGreen": 106.65
       },
       "HPCL": {
-        "Petrol": 108.03,
-        "Diesel": 101.29,
-        "Power95": 117.69,
-        "TurboJet": 104.89,
+        "Petrol": 108.02,
+        "Diesel": 101.28,
+        "Power95": 117.68,
+        "TurboJet": 104.88,
         "Power100": 168.0
       }
     },
@@ -125,10 +125,10 @@
     },
     "Panaji": {
       "IOCL": {
-        "Petrol": 103.9,
-        "Diesel": 95.79,
+        "Petrol": 103.87,
+        "Diesel": 95.76,
         "XP100": 167.35,
-        "XP95": 112.81
+        "XP95": 112.78
       },
       "HPCL": {
         "Petrol": 103.91,
@@ -146,10 +146,10 @@
         "XP100": 167.35
       },
       "HPCL": {
-        "Petrol": 101.84,
-        "Diesel": 97.95,
-        "Power95": 111.41,
-        "TurboJet": 101.46,
+        "Petrol": 101.85,
+        "Diesel": 97.97,
+        "Power95": 111.43,
+        "TurboJet": 101.48,
         "Power100": 168.0
       }
     },
@@ -160,10 +160,10 @@
         "XP95": 110.23
       },
       "HPCL": {
-        "Petrol": 101.76,
-        "Diesel": 97.89,
-        "Power95": 111.08,
-        "TurboJet": 101.4,
+        "Petrol": 101.73,
+        "Diesel": 97.86,
+        "Power95": 111.05,
+        "TurboJet": 101.37,
         "Power100": 168.0
       }
     },
@@ -177,7 +177,7 @@
         "Petrol": 101.47,
         "Diesel": 97.59,
         "Power95": 110.8,
-        "TurboJet": 101.1
+        "TurboJet": 101.11
       }
     },
     "Rajkot": {
@@ -188,10 +188,10 @@
         "XtraGreen": 102.96
       },
       "HPCL": {
-        "Petrol": 101.58,
-        "Diesel": 97.72,
-        "Power95": 110.91,
-        "TurboJet": 101.23,
+        "Petrol": 101.59,
+        "Diesel": 97.73,
+        "Power95": 110.92,
+        "TurboJet": 101.24,
         "Power100": 168.0
       }
     },
@@ -221,16 +221,16 @@
     },
     "Shimla": {
       "IOCL": {
-        "Petrol": 103.14,
-        "Diesel": 95.01,
-        "XP95": 111.76,
-        "XtraGreen": 100.27
+        "Petrol": 103.11,
+        "Diesel": 94.99,
+        "XP95": 111.73,
+        "XtraGreen": 100.24
       },
       "HPCL": {
-        "Petrol": 103.19,
-        "Diesel": 95.27,
-        "Power95": 112.37,
-        "TurboJet": 98.63
+        "Petrol": 103.15,
+        "Diesel": 95.22,
+        "Power95": 112.33,
+        "TurboJet": 98.6
       }
     },
     "Ranchi": {
@@ -336,8 +336,8 @@
       "HPCL": {
         "Petrol": 113.48,
         "Diesel": 102.4,
-        "Power95": 118.74,
-        "TurboJet": 102.58,
+        "Power95": 120.35,
+        "TurboJet": 103.72,
         "Power100": 168.0
       }
     },
@@ -381,10 +381,10 @@
         "XtraGreen": 104.9
       },
       "HPCL": {
-        "Petrol": 114.58,
-        "Diesel": 99.68,
-        "Power95": 124.84,
-        "TurboJet": 103.24,
+        "Petrol": 114.53,
+        "Diesel": 99.63,
+        "Power95": 124.79,
+        "TurboJet": 103.19,
         "Power100": 168.0
       }
     },
@@ -410,10 +410,10 @@
         "XtraGreen": 104.84
       },
       "HPCL": {
-        "Petrol": 114.36,
-        "Diesel": 99.49,
-        "Power95": 124.63,
-        "TurboJet": 103.03
+        "Petrol": 114.35,
+        "Diesel": 99.48,
+        "Power95": 124.62,
+        "TurboJet": 103.02
       }
     },
     "Mumbai": {
@@ -472,9 +472,9 @@
         "XtraGreen": 104.31
       },
       "HPCL": {
-        "Petrol": 112.39,
+        "Petrol": 112.4,
         "Diesel": 99.03,
-        "Power95": 122.11,
+        "Power95": 122.12,
         "TurboJet": 102.59,
         "Power100": 168.0
       }
@@ -502,10 +502,10 @@
     },
     "Shillong": {
       "IOCL": {
-        "Petrol": 102.64,
-        "Diesel": 94.13,
-        "XP95": 110.11,
-        "XtraGreen": 98.77,
+        "Petrol": 102.63,
+        "Diesel": 94.12,
+        "XP95": 110.1,
+        "XtraGreen": 98.76,
         "XP100": 167.35
       },
       "HPCL": {
@@ -517,24 +517,24 @@
     },
     "Aizawl": {
       "IOCL": {
-        "Petrol": 106.51,
-        "Diesel": 95.14,
-        "XP95": 115.17,
-        "XtraGreen": 100.14,
+        "Petrol": 106.48,
+        "Diesel": 95.12,
+        "XP95": 115.14,
+        "XtraGreen": 100.12,
         "XP100": 167.35
       },
       "HPCL": {
-        "Petrol": 106.5,
-        "Diesel": 95.17,
-        "Power95": 115.82,
-        "TurboJet": 98.57
+        "Petrol": 106.54,
+        "Diesel": 95.21,
+        "Power95": 115.86,
+        "TurboJet": 98.61
       }
     },
     "Kohima": {
       "IOCL": {
-        "Petrol": 104.9,
+        "Petrol": 104.89,
         "Diesel": 96.18,
-        "XP95": 111.09,
+        "XP95": 111.08,
         "XtraGreen": 101.47,
         "XP100": 167.35
       },
@@ -581,9 +581,9 @@
         "XP95": 118.65
       },
       "HPCL": {
-        "Petrol": 109.11,
-        "Diesel": 100.82,
-        "Power95": 119.18,
+        "Petrol": 109.12,
+        "Diesel": 100.83,
+        "Power95": 119.19,
         "TurboJet": 104.53,
         "Power100": 168.0
       }
@@ -607,10 +607,10 @@
         "Diesel": 95.47
       },
       "HPCL": {
-        "Petrol": 105.44,
+        "Petrol": 105.45,
         "Diesel": 95.37,
-        "Power95": 114.82,
-        "TurboJet": 98.84
+        "Power95": 114.83,
+        "TurboJet": 98.85
       }
     },
     "Jalandhar": {
@@ -621,10 +621,10 @@
         "XtraGreen": 100.12
       },
       "HPCL": {
-        "Petrol": 104.96,
-        "Diesel": 94.9,
-        "Power95": 114.35,
-        "TurboJet": 98.38
+        "Petrol": 104.82,
+        "Diesel": 94.77,
+        "Power95": 114.21,
+        "TurboJet": 98.25
       }
     },
     "Jaipur": {
@@ -666,10 +666,10 @@
         "XtraGreen": 103.95
       },
       "HPCL": {
-        "Petrol": 113.44,
-        "Diesel": 98.49,
-        "Power95": 123.69,
-        "TurboJet": 102.04
+        "Petrol": 113.47,
+        "Diesel": 98.52,
+        "Power95": 123.72,
+        "TurboJet": 102.07
       }
     },
     "Kota": {
@@ -689,9 +689,9 @@
     },
     "Gangtok": {
       "IOCL": {
-        "Petrol": 110.8,
+        "Petrol": 110.81,
         "Diesel": 97.7,
-        "XP95": 116.85
+        "XP95": 116.86
       }
     },
     "Chennai": {
@@ -716,10 +716,10 @@
         "XtraGreen": 105.05
       },
       "HPCL": {
-        "Petrol": 108.57,
-        "Diesel": 100.39,
-        "Power95": 117.38,
-        "TurboJet": 103.69,
+        "Petrol": 108.43,
+        "Diesel": 100.26,
+        "Power95": 117.24,
+        "TurboJet": 103.56,
         "Power100": 168.0
       }
     },
@@ -745,10 +745,10 @@
         "XtraGreen": 105.11
       },
       "HPCL": {
-        "Petrol": 108.39,
-        "Diesel": 100.23,
-        "Power95": 117.21,
-        "TurboJet": 103.53
+        "Petrol": 108.62,
+        "Diesel": 100.44,
+        "Power95": 117.44,
+        "TurboJet": 103.74
       }
     },
     "Hyderabad": {
@@ -864,26 +864,26 @@
         "XtraGreen": 101.17
       },
       "HPCL": {
-        "Petrol": 102.14,
-        "Diesel": 95.6,
-        "Power95": 111.52,
-        "TurboJet": 99.15,
+        "Petrol": 102.07,
+        "Diesel": 95.54,
+        "Power95": 111.45,
+        "TurboJet": 99.09,
         "Power100": 168.0
       }
     },
     "Dehradun": {
       "IOCL": {
-        "Petrol": 100.51,
-        "Diesel": 95.9,
-        "XP95": 108.95,
-        "XtraGreen": 101.51,
+        "Petrol": 100.49,
+        "Diesel": 95.89,
+        "XP95": 108.93,
+        "XtraGreen": 101.49,
         "XP100": 167.35
       },
       "HPCL": {
-        "Petrol": 100.84,
-        "Diesel": 96.19,
-        "Power95": 110.02,
-        "TurboJet": 99.68,
+        "Petrol": 100.82,
+        "Diesel": 96.18,
+        "Power95": 110.0,
+        "TurboJet": 99.67,
         "Power100": 168.0
       }
     },
@@ -1007,15 +1007,15 @@
     },
     "Leh": {
       "IOCL": {
-        "Petrol": 109.78,
-        "Diesel": 94.51,
-        "XP95": 118.75
+        "Petrol": 109.75,
+        "Diesel": 94.49,
+        "XP95": 118.72
       },
       "HPCL": {
-        "Petrol": 109.92,
-        "Diesel": 94.64,
-        "Power95": 119.17,
-        "TurboJet": 97.93
+        "Petrol": 109.88,
+        "Diesel": 94.62,
+        "Power95": 119.13,
+        "TurboJet": 97.91
       }
     },
     "Kavaratti": {
@@ -1070,7 +1070,7 @@
         "XtraGreen": 92.17
       },
       "HPCL": {
-        "Petrol": 97.85,
+        "Petrol": 97.84,
         "Diesel": 87.23,
         "Power95": 106.84,
         "TurboJet": 90.17
@@ -1121,9 +1121,9 @@
         "XtraGreen": 105.64
       },
       "HPCL": {
-        "Petrol": 114.3,
-        "Diesel": 100.26,
-        "Power95": 123.93,
+        "Petrol": 114.29,
+        "Diesel": 100.25,
+        "Power95": 123.92,
         "TurboJet": 103.75
       }
     },
@@ -1137,7 +1137,7 @@
       "HPCL": {
         "Petrol": 108.03,
         "Diesel": 101.29,
-        "Power95": 117.69,
+        "Power95": 117.68,
         "TurboJet": 104.89,
         "Power100": 168.0
       }
@@ -1181,9 +1181,9 @@
       },
       "HPCL": {
         "Petrol": 101.84,
-        "Diesel": 97.95,
-        "Power95": 111.4,
-        "TurboJet": 101.46,
+        "Diesel": 97.96,
+        "Power95": 111.41,
+        "TurboJet": 101.47,
         "Power100": 168.0
       }
     },
@@ -1194,10 +1194,10 @@
         "XP95": 110.23
       },
       "HPCL": {
-        "Petrol": 101.82,
-        "Diesel": 97.96,
-        "Power95": 111.15,
-        "TurboJet": 101.46,
+        "Petrol": 101.81,
+        "Diesel": 97.94,
+        "Power95": 111.14,
+        "TurboJet": 101.45,
         "Power100": 168.0
       }
     },
@@ -1209,8 +1209,8 @@
       },
       "HPCL": {
         "Petrol": 101.48,
-        "Diesel": 97.59,
-        "Power95": 110.8,
+        "Diesel": 97.6,
+        "Power95": 110.81,
         "TurboJet": 101.11
       }
     },
@@ -1247,23 +1247,23 @@
       },
       "HPCL": {
         "Petrol": 103.25,
-        "Diesel": 95.9,
+        "Diesel": 95.91,
         "Power95": 112.89,
-        "TurboJet": 99.59,
+        "TurboJet": 99.6,
         "Power100": 168.0
       }
     },
     "Shimla": {
       "IOCL": {
         "Petrol": 103.16,
-        "Diesel": 95.03,
-        "XP95": 111.79,
+        "Diesel": 95.02,
+        "XP95": 111.78,
         "XtraGreen": 100.28
       },
       "HPCL": {
-        "Petrol": 103.16,
-        "Diesel": 95.21,
-        "Power95": 112.37,
+        "Petrol": 103.15,
+        "Diesel": 95.2,
+        "Power95": 112.36,
         "TurboJet": 98.61
       }
     },
@@ -1491,10 +1491,10 @@
         "XtraGreen": 103.62
       },
       "HPCL": {
-        "Petrol": 111.73,
-        "Diesel": 98.42,
-        "Power95": 121.45,
-        "TurboJet": 101.98,
+        "Petrol": 111.72,
+        "Diesel": 98.41,
+        "Power95": 121.44,
+        "TurboJet": 101.97,
         "Power100": 168.0
       }
     },
@@ -1506,9 +1506,9 @@
         "XtraGreen": 104.31
       },
       "HPCL": {
-        "Petrol": 112.39,
+        "Petrol": 112.4,
         "Diesel": 99.03,
-        "Power95": 122.11,
+        "Power95": 122.12,
         "TurboJet": 102.59,
         "Power100": 168.0
       }
@@ -1551,17 +1551,17 @@
     },
     "Aizawl": {
       "IOCL": {
-        "Petrol": 106.53,
+        "Petrol": 106.52,
         "Diesel": 95.15,
-        "XP95": 115.17,
+        "XP95": 115.16,
         "XtraGreen": 100.14,
         "XP100": 167.35
       },
       "HPCL": {
-        "Petrol": 106.49,
-        "Diesel": 95.16,
-        "Power95": 115.81,
-        "TurboJet": 98.56
+        "Petrol": 106.51,
+        "Diesel": 95.18,
+        "Power95": 115.83,
+        "TurboJet": 98.58
       }
     },
     "Kohima": {
@@ -1629,10 +1629,10 @@
         "XP95": 114.19
       },
       "HPCL": {
-        "Petrol": 105.49,
-        "Diesel": 95.41,
-        "Power95": 114.87,
-        "TurboJet": 98.88
+        "Petrol": 105.5,
+        "Diesel": 95.42,
+        "Power95": 114.88,
+        "TurboJet": 98.89
       }
     },
     "Amritsar": {
@@ -1641,10 +1641,10 @@
         "Diesel": 95.47
       },
       "HPCL": {
-        "Petrol": 105.43,
+        "Petrol": 105.44,
         "Diesel": 95.36,
-        "Power95": 114.81,
-        "TurboJet": 98.83
+        "Power95": 114.82,
+        "TurboJet": 98.84
       }
     },
     "Jalandhar": {
@@ -1656,9 +1656,9 @@
       },
       "HPCL": {
         "Petrol": 104.9,
-        "Diesel": 94.84,
+        "Diesel": 94.85,
         "Power95": 114.29,
-        "TurboJet": 98.32
+        "TurboJet": 98.33
       }
     },
     "Jaipur": {
@@ -1702,7 +1702,7 @@
       "HPCL": {
         "Petrol": 113.46,
         "Diesel": 98.51,
-        "Power95": 123.71,
+        "Power95": 123.72,
         "TurboJet": 102.06
       }
     },
@@ -1779,10 +1779,10 @@
         "XtraGreen": 105.11
       },
       "HPCL": {
-        "Petrol": 108.4,
-        "Diesel": 100.24,
-        "Power95": 117.22,
-        "TurboJet": 103.54
+        "Petrol": 108.46,
+        "Diesel": 100.3,
+        "Power95": 117.28,
+        "TurboJet": 103.6
       }
     },
     "Hyderabad": {
@@ -1875,7 +1875,7 @@
         "XP100": 0.0
       },
       "HPCL": {
-        "Petrol": 102.83,
+        "Petrol": 102.82,
         "Diesel": 96.22,
         "Power95": 112.13,
         "TurboJet": 99.75,
@@ -1901,24 +1901,24 @@
       "HPCL": {
         "Petrol": 102.13,
         "Diesel": 95.59,
-        "Power95": 111.51,
+        "Power95": 111.5,
         "TurboJet": 99.14,
         "Power100": 168.0
       }
     },
     "Dehradun": {
       "IOCL": {
-        "Petrol": 100.51,
+        "Petrol": 100.5,
         "Diesel": 95.9,
-        "XP95": 108.95,
+        "XP95": 108.94,
         "XtraGreen": 101.51,
         "XP100": 167.35
       },
       "HPCL": {
-        "Petrol": 100.6,
-        "Diesel": 95.99,
-        "Power95": 109.8,
-        "TurboJet": 99.48,
+        "Petrol": 100.55,
+        "Diesel": 95.95,
+        "Power95": 109.76,
+        "TurboJet": 99.44,
         "Power100": 168.0
       }
     },
@@ -2024,7 +2024,7 @@
         "Petrol": 108.4,
         "Diesel": 96.42,
         "Power95": 118.31,
-        "TurboJet": 100.01
+        "TurboJet": 100.0
       }
     },
     "Jammu": {
@@ -2042,15 +2042,15 @@
     },
     "Leh": {
       "IOCL": {
-        "Petrol": 109.78,
+        "Petrol": 109.77,
         "Diesel": 94.51,
-        "XP95": 118.77
+        "XP95": 118.76
       },
       "HPCL": {
-        "Petrol": 109.83,
-        "Diesel": 94.57,
-        "Power95": 119.08,
-        "TurboJet": 97.86
+        "Petrol": 109.78,
+        "Diesel": 94.53,
+        "Power95": 119.03,
+        "TurboJet": 97.82
       }
     },
     "Kavaratti": {
